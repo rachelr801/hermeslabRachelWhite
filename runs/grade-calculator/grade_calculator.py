@@ -1,3 +1,7 @@
+# INF601 - Advanced Programming in Python
+# Rachel White
+# Hermes Lab
+
 import csv
 
 # Read students.csv
