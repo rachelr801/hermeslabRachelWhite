@@ -1,0 +1,14 @@
+/opt/data/hermes-lab/file-organizer/CSVFiles:
+data.csv
+grades.csv
+
+/opt/data/hermes-lab/file-organizer/Images:
+picture.jpg
+
+/opt/data/hermes-lab/file-organizer/PDFs:
+assignment.pdf
+report.pdf
+
+/opt/data/hermes-lab/file-organizer/TextFiles:
+homework.txt
+notes.txt
